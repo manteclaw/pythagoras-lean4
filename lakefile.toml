@@ -1,0 +1,11 @@
+name = "pythagoras-lean4"
+version = "0.1.0"
+defaultTargets = ["Pythagoras"]
+
+[[lean_lib]]
+name = "Pythagoras"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
